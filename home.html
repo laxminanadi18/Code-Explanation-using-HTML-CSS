@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Home - Code Explainer</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="nav-logo">
+            💻 Code<span>Explainer</span>
+        </div>
+
+        <div class="nav-links">
+
+            <a href="{{ url_for('home') }}"
+               class="active">
+                Home
+            </a>
+
+            <a href="{{ url_for('explainer') }}">
+                Code Explainer
+            </a>
+
+            <a href="{{ url_for('logout') }}"
+               class="logout-btn">
+                Logout
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- HOME CONTENT -->
+
+    <main class="home-container">
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="badge">
+                    🤖 AI CODE ASSISTANT
+                </span>
+
+                <h1>
+                    Understand Any Code<br>
+                    <span>In Simple English</span>
+                </h1>
+
+                <p>
+                    Welcome, <strong>{{ username }}</strong>!
+                    Paste your programming code and get a
+                    clear explanation that anyone can understand.
+                </p>
+
+                <a href="{{ url_for('explainer') }}"
+                   class="primary-btn hero-btn">
+                    Explain My Code →
+                </a>
+
+            </div>
+
+
+            <div class="hero-card">
+
+                <div class="code-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+
+                <pre><code>def hello():
+    message = "Hello World!"
+    print(message)
+
+hello()</code></pre>
+
+                <div class="arrow">↓</div>
+
+                <div class="simple-box">
+
+                    <strong>💡 Simple Explanation</strong>
+
+                    <p>
+                        This function creates a message
+                        saying "Hello World!" and displays
+                        it on the screen.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+
+        <section class="features">
+
+            <h2>How It Works</h2>
+
+            <p class="section-subtitle">
+                Three simple steps to understand your code
+            </p>
+
+            <div class="feature-grid">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">📋</div>
+
+                    <h3>1. Paste Code</h3>
+
+                    <p>
+                        Enter or paste your programming
+                        code into the Code Explainer.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">🤖</div>
+
+                    <h3>2. AI Analysis</h3>
+
+                    <p>
+                        The AI analyzes your code and
+                        understands its purpose.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">💡</div>
+
+                    <h3>3. Get Explanation</h3>
+
+                    <p>
+                        Receive a simple explanation
+                        in easy-to-understand English.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
